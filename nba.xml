@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="ChatGPT">
+
+  <!-- NBA 1 -->
+  <channel id="nba1">
+    <display-name>NBA 1</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba1">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 2 -->
+  <channel id="nba2">
+    <display-name>NBA 2</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba2">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 3 -->
+  <channel id="nba3">
+    <display-name>NBA 3</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba3">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 4 -->
+  <channel id="nba4">
+    <display-name>NBA 4</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba4">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 5 -->
+  <channel id="nba5">
+    <display-name>NBA 5</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba5">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 6 -->
+  <channel id="nba6">
+    <display-name>NBA 6</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba6">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 7 -->
+  <channel id="nba7">
+    <display-name>NBA 7</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba7">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 8 -->
+  <channel id="nba8">
+    <display-name>NBA 8</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba8">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 9 -->
+  <channel id="nba9">
+    <display-name>NBA 9</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba9">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 10 -->
+  <channel id="nba10">
+    <display-name>NBA 10</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba10">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+
+  <!-- NBA 11 -->
+  <channel id="nba11">
+    <display-name>NBA 11</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg" />
+  </channel>
+
+  <programme start="20251126T000000 -0600" stop="20251126T235900 -0600" channel="nba11">
+    <title>NBA Daily Game Feed</title>
+    <desc>Partidos, análisis y resumen de la NBA.</desc>
+    <category>Sports</category>
+    <category>Basketball</category>
+  </programme>
+
+</tv>
